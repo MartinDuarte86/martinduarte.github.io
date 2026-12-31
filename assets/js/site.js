@@ -126,14 +126,14 @@
         '<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-8">' +
           '<div class="space-y-2">' +
             '<a href="/" class="font-heading font-bold tracking-tighter text-base flex items-center gap-2"><span class="text-blue-600" aria-hidden="true">←</span> MARTINDUARTE</a>' +
-            '<p class="text-[10px] font-black uppercase tracking-widest text-slate-400">© 2026 Martín Duarte · Enterprise Data Strategy</p>' +
+            '<p class="text-[10px] font-black uppercase tracking-widest text-slate-400">© ' + new Date().getFullYear() + ' Martín Duarte · Datos e inteligencia artificial para pymes</p>' +
           '</div>' +
           '<nav class="flex flex-wrap gap-x-6 gap-y-2 text-[11px] font-bold text-slate-500" aria-label="Servicios">' + links + '</nav>' +
           '<div class="flex gap-4 text-[11px] font-black uppercase text-slate-500">' +
             '<a href="/ebooks/" class="hover:text-blue-600" data-ev="click_ebooks" data-ev-label="footer">Ebooks</a>' +
             '<a href="/blog/" class="hover:text-blue-600" data-ev="click_blog" data-ev-label="footer">Blog</a>' +
             '<a href="/tienda/" class="hover:text-blue-600" data-ev="click_tienda" data-ev-label="footer">Tienda</a>' +
-            '<a href="https://linkedin.com/in/martinduarte" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">LinkedIn</a>' +
+            '<a href="https://linkedin.com/in/martinduarte" target="_blank" rel="noopener noreferrer" data-ev="click_linkedin" data-ev-label="footer" class="hover:text-blue-600">LinkedIn</a>' +
           '</div>' +
         '</div>' +
       '</footer>';
