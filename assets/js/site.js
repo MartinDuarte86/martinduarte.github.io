@@ -92,6 +92,7 @@
           '<div class="hidden md:flex items-center gap-8 text-[11px] font-black uppercase tracking-[0.18em] text-slate-500">' +
             '<a href="/ebooks/" class="' + (ebooksActive ? 'text-blue-600' : 'hover:text-blue-600') +
               ' transition-colors" data-ev="click_ebooks" data-ev-label="nav">Ebooks</a>' +
+            '<a href="/blog/" class="nav-blog hover:text-blue-600 transition-colors" data-ev="click_blog" data-ev-label="nav">Blog</a>' +
             '<a href="/tienda/" class="' + (tiendaActive ? 'text-blue-600' : 'hover:text-blue-600') +
               ' transition-colors" data-ev="click_tienda" data-ev-label="nav">Tienda</a>' +
             '<div class="nav-wrap relative">' +
@@ -130,6 +131,7 @@
           '<nav class="flex flex-wrap gap-x-6 gap-y-2 text-[11px] font-bold text-slate-500" aria-label="Servicios">' + links + '</nav>' +
           '<div class="flex gap-4 text-[11px] font-black uppercase text-slate-500">' +
             '<a href="/ebooks/" class="hover:text-blue-600" data-ev="click_ebooks" data-ev-label="footer">Ebooks</a>' +
+            '<a href="/blog/" class="hover:text-blue-600" data-ev="click_blog" data-ev-label="footer">Blog</a>' +
             '<a href="/tienda/" class="hover:text-blue-600" data-ev="click_tienda" data-ev-label="footer">Tienda</a>' +
             '<a href="https://linkedin.com/in/martinduarte" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">LinkedIn</a>' +
           '</div>' +
@@ -214,7 +216,9 @@
       '.nav-dd-link--active{background:#eff6ff;color:#1d4ed8}' +
       // Link a la tienda visible solo en mobile (md:hidden no está compilado en tailwind.css).
       '.nav-tienda-m{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:2.25rem;height:2.25rem;border-radius:9999px;background:#eff6ff;color:#2563eb}' +
-      '@media (min-width:768px){.nav-tienda-m{display:none}}';
+      '@media (min-width:768px){.nav-tienda-m{display:none}}' +
+      // En tablets el menú no entra completo: Blog queda en el pie.
+      '@media (max-width:899px){.nav-blog{display:none}}';
     var s = document.createElement('style');
     s.textContent = css;
     document.head.appendChild(s);
