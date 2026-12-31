@@ -26,11 +26,11 @@
 
   // ===== Los 5 pilares (orden = orden del menú) =====
   var PILARES = [
-    { nombre: 'Arquitectura de Datos',   slug: 'arquitectura-de-datos',   icono: '📊' },
-    { nombre: 'Inteligencia Artificial', slug: 'inteligencia-artificial', icono: '🤖' },
-    { nombre: 'Automatizaciones',        slug: 'automatizaciones',        icono: '⚡' },
+    { nombre: 'Datos y nube',  slug: 'arquitectura-de-datos',   icono: '📊' },
+    { nombre: 'Inteligencia artificial', slug: 'inteligencia-artificial', icono: '🤖' },
+    { nombre: 'Integraciones y automatizaciones',     slug: 'automatizaciones',        icono: '⚡' },
     { nombre: 'Tienda Nube',             slug: 'tienda-nube',             icono: '🛒' },
-    { nombre: 'Desarrollo Web',          slug: 'desarrollo-web',          icono: '⚙️' }
+    { nombre: 'Páginas y aplicaciones web',       slug: 'desarrollo-web',          icono: '⚙️' }
   ];
 
   // ===== Analítica (se cargan una sola vez, con guarda de placeholder) =====

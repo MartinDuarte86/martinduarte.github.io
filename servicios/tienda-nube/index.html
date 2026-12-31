@@ -1,222 +1,128 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tienda Nube — Tu tienda online lista para vender | Martín Duarte</title>
-    <meta name="description" content="Implementación profesional de tiendas en TiendaNube: productos, pagos, envíos y capacitación. Planes Básico, Intermedio y Premium con precios visibles (USD 180–900).">
-    <meta name="author" content="Martín Duarte">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#0F172A">
-    <link rel="canonical" href="https://martinduarte.com/servicios/tienda-nube/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Martín Duarte">
-    <meta property="og:locale" content="es_AR">
-    <meta property="og:title" content="Tienda Nube — Tu tienda online lista para vender | Martín Duarte">
-    <meta property="og:description" content="Configuración profesional en TiendaNube. Empezás a vender desde el primer día, sin preocuparte por lo técnico.">
-    <meta property="og:url" content="https://martinduarte.com/servicios/tienda-nube/">
-    <meta property="og:image" content="https://martinduarte.com/assets/martin-profile.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link rel="stylesheet" href="/assets/css/tailwind.css">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiendas en Tienda Nube con precio publicado | Martín Duarte</title>
+<meta name="description" content="Armo tu tienda en Tienda Nube: productos, pagos, envíos y capacitación. Tres planes con precio publicado, de USD 180 a 900.">
+<meta name="author" content="Martín Duarte">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0F172A">
+<link rel="canonical" href="https://martinduarte.com/servicios/tienda-nube/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Martín Duarte">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Tiendas en Tienda Nube con precio publicado | Martín Duarte">
+<meta property="og:description" content="Armo tu tienda en Tienda Nube: productos, pagos, envíos y capacitación. Tres planes con precio publicado, de USD 180 a 900.">
+<meta property="og:url" content="https://martinduarte.com/servicios/tienda-nube/">
+<meta property="og:image" content="https://martinduarte.com/assets/martin-profile.jpg">
+<meta property="og:image:alt" content="Martín Duarte">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tiendas en Tienda Nube con precio publicado | Martín Duarte">
+<meta name="twitter:description" content="Armo tu tienda en Tienda Nube: productos, pagos, envíos y capacitación. Tres planes con precio publicado, de USD 180 a 900.">
+<meta name="twitter:image" content="https://martinduarte.com/assets/martin-profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="/assets/css/home.css">
+<link rel="stylesheet" href="/assets/css/servicios.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://martinduarte.com/servicios/tienda-nube/#service",
+      "name": "Tienda Nube",
+      "description": "Armo tu tienda en Tienda Nube: productos, pagos, envíos y capacitación. Tres planes con precio publicado, de USD 180 a 900.",
+      "url": "https://martinduarte.com/servicios/tienda-nube/",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://martinduarte.com/#martin",
+        "name": "Martín Duarte",
+        "url": "https://martinduarte.com/"
+      },
+      "areaServed": "AR",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Pymes, emprendedores y pequeñas industrias"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://martinduarte.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Servicios",
+          "item": "https://martinduarte.com/#ayuda"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tienda Nube",
+          "item": "https://martinduarte.com/servicios/tienda-nube/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Necesito experiencia para manejar la tienda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todos los planes incluyen capacitación para que la puedas manejar vos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo vender por Instagram y Facebook?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, desde el plan Intermedio, que también incluye Google Shopping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve si también tengo un local?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El plan Premium incluye un punto de venta para el local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede conectar con mi sistema de gestión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, es un módulo aparte. Más detalles en integraciones."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
-<body class="antialiased" data-pilar="tienda-nube">
-
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[100] focus:top-4 focus:left-4 focus:bg-slate-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-full text-sm font-bold">Saltar al contenido</a>
-
-    <div id="site-nav"></div>
-    <div id="site-whatsapp"></div>
-
-    <main id="main">
-        <section class="pt-36 pb-10 px-6 max-w-7xl mx-auto">
-            <div class="flex items-center justify-between flex-wrap gap-4">
-                <nav class="text-[12px] font-bold uppercase tracking-widest text-slate-400" aria-label="Miga de pan">
-                    <a href="/" class="hover:text-blue-600">Inicio</a> <span class="mx-2" aria-hidden="true">›</span>
-                    <a href="/#ayuda" class="hover:text-blue-600">Servicios</a> <span class="mx-2" aria-hidden="true">›</span>
-                    <span class="text-slate-700">Tienda Nube</span>
-                </nav>
-                <a href="/" class="text-[12px] font-black uppercase tracking-widest text-blue-600 hover:text-blue-800">← Volver al inicio</a>
-            </div>
-        </section>
-
-        <section class="pb-6 px-6 max-w-4xl mx-auto text-center">
-            <h1 class="text-5xl md:text-6xl font-extrabold leading-[0.95] tracking-tighter">Tu tienda online, <span class="text-blue-600">lista para vender.</span></h1>
-            <p class="text-lg text-slate-500 leading-relaxed max-w-2xl mx-auto font-medium mt-6">Configuración profesional en TiendaNube: productos, pagos, envíos y capacitación. Empezás a vender desde el primer día, sin preocuparte por lo técnico.</p>
-            <a href="#servicios-pilar" class="inline-block mt-8 px-8 py-4 bg-blue-600 text-white rounded-2xl font-black shadow-2xl shadow-blue-200 hover:scale-105 transition-all text-sm uppercase tracking-widest">Ver los planes ↓</a>
-        </section>
-
-        <section id="servicios-pilar" class="px-6 max-w-7xl mx-auto py-12">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <p class="pill text-blue-600 mb-3">Pilar</p>
-                <h2 class="text-4xl md:text-5xl font-extrabold tracking-tighter">Tienda Nube</h2>
-                <p class="text-slate-500 mt-4 text-lg">Para pymes, emprendedores y público general que quiere empezar a vender online. 3 niveles por alcance, con precio visible.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
-
-                <!-- Básico -->
-                <div class="sub-card">
-                    <div class="px-8 py-7 border-b border-slate-100">
-                        <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Plan</p>
-                        <h3 class="text-2xl font-extrabold">Básico</h3>
-                        <p class="text-sm text-slate-500 mt-1">Tienda lista para operar</p>
-                        <p class="text-3xl font-black text-blue-600 mt-4">USD 180 – 250</p>
-                        <p class="text-[11px] text-slate-400 font-bold uppercase">Pago único · Entrega 5–7 días hábiles</p>
-                    </div>
-                    <div class="px-8 py-7 space-y-4 flex-1">
-                        <ul class="text-sm text-slate-600 space-y-1.5">
-                            <li>✓ Configuración completa (nombre, logo, colores)</li>
-                            <li>✓ Template a elección + dominio</li>
-                            <li>✓ Hasta 150 productos · edición de fotos con IA</li>
-                            <li>✓ Pago Nube + Envío Nube</li>
-                            <li>✓ Capacitación 1 hora</li>
-                        </ul>
-                        <button type="button" onclick="openBooking()" data-ev="click_plan_ecommerce" data-ev-label="basico" class="w-full py-3.5 border-2 border-slate-900 text-slate-900 rounded-full font-bold hover:bg-slate-900 hover:text-white transition-all text-xs uppercase tracking-widest">Consultar</button>
-                        <details class="border-t border-slate-100 pt-4"><summary class="flex items-center justify-between font-black text-[12px] uppercase tracking-widest text-blue-700">Preguntas frecuentes<svg class="chev w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" d="M19 9l-7 7-7-7"/></svg></summary><div class="mt-4 space-y-2">
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Qué incluye el plan Básico?</summary><p class="text-slate-500 text-sm mt-2">Configuración completa, template a elección, dominio, hasta 150 productos, Pago y Envío Nube y capacitación de 1 hora.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿En cuánto tiempo está lista?</summary><p class="text-slate-500 text-sm mt-2">5–7 días hábiles.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Me alcanza para empezar a vender?</summary><p class="text-slate-500 text-sm mt-2">Sí; es una tienda lista para operar desde el primer día.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Necesito experiencia previa?</summary><p class="text-slate-500 text-sm mt-2">No; incluye capacitación para que la gestiones vos.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Puedo subir de plan después?</summary><p class="text-slate-500 text-sm mt-2">Sí, se puede escalar a Intermedio o Premium.</p></details>
-                        </div></details>
-                    </div>
-                </div>
-
-                <!-- Intermedio -->
-                <div class="sub-card border-2 border-blue-600 relative">
-                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-[9px] font-black uppercase tracking-widest px-4 py-1.5 rounded-full z-10">Más elegido</div>
-                    <div class="px-8 py-7 border-b border-blue-100 bg-blue-50">
-                        <p class="text-[10px] font-black uppercase tracking-widest text-blue-600 mb-2">Plan</p>
-                        <h3 class="text-2xl font-extrabold">Intermedio</h3>
-                        <p class="text-sm text-slate-500 mt-1">Tienda completa y conectada</p>
-                        <p class="text-3xl font-black text-blue-600 mt-4">USD 350 – 480</p>
-                        <p class="text-[11px] text-slate-400 font-bold uppercase">Pago único · Entrega 10–14 días hábiles</p>
-                    </div>
-                    <div class="px-8 py-7 space-y-4 flex-1">
-                        <ul class="text-sm text-slate-600 space-y-1.5">
-                            <li>✓ Todo el Básico, más:</li>
-                            <li>✓ Personalización avanzada + SEO con IA</li>
-                            <li>✓ Hasta 300 productos · 2 centros de distribución</li>
-                            <li>✓ Mercado Pago + Andreani / OCA</li>
-                            <li>✓ Instagram, Facebook y Google Shopping</li>
-                            <li>✓ Panel de estadísticas · Capacitación 2 horas</li>
-                        </ul>
-                        <button type="button" onclick="openBooking()" data-ev="click_plan_ecommerce" data-ev-label="intermedio" class="w-full py-3.5 bg-blue-600 text-white rounded-full font-bold hover:bg-blue-700 transition-all text-xs uppercase tracking-widest shadow-lg shadow-blue-200">Consultar</button>
-                        <details class="border-t border-slate-100 pt-4"><summary class="flex items-center justify-between font-black text-[12px] uppercase tracking-widest text-blue-700">Preguntas frecuentes<svg class="chev w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" d="M19 9l-7 7-7-7"/></svg></summary><div class="mt-4 space-y-2">
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Qué suma respecto del Básico?</summary><p class="text-slate-500 text-sm mt-2">Personalización avanzada, SEO con IA, hasta 300 productos, Mercado Pago + logística (Andreani/OCA), canales sociales y panel de estadísticas.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Cuánto tarda la entrega?</summary><p class="text-slate-500 text-sm mt-2">10–14 días hábiles.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Incluye venta por Instagram y Facebook?</summary><p class="text-slate-500 text-sm mt-2">Sí, más Google Shopping.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Para quién es?</summary><p class="text-slate-500 text-sm mt-2">Para quien ya vende y quiere una tienda más completa y conectada.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Incluye capacitación?</summary><p class="text-slate-500 text-sm mt-2">Sí, 2 horas sobre marketing, canales y reportes.</p></details>
-                        </div></details>
-                    </div>
-                </div>
-
-                <!-- Premium -->
-                <div class="sub-card">
-                    <div class="px-8 py-7 border-b border-slate-100">
-                        <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Plan</p>
-                        <h3 class="text-2xl font-extrabold">Premium</h3>
-                        <p class="text-sm text-slate-500 mt-1">Solución 360° y multicanal</p>
-                        <p class="text-3xl font-black text-blue-600 mt-4">USD 600 – 900</p>
-                        <p class="text-[11px] text-slate-400 font-bold uppercase">Pago único · Entrega 18–25 días hábiles</p>
-                    </div>
-                    <div class="px-8 py-7 space-y-4 flex-1">
-                        <ul class="text-sm text-slate-600 space-y-1.5">
-                            <li>✓ Todo el Intermedio, más:</li>
-                            <li>✓ Ajustes HTML/CSS · productos ilimitados</li>
-                            <li>✓ Checkout con tu identidad</li>
-                            <li>✓ Todos los medios de pago y operadores</li>
-                            <li>✓ Marketplaces (Mercado Libre, TikTok, Pinterest)</li>
-                            <li>✓ Panel financiero + POS · Capacitación 3 horas</li>
-                        </ul>
-                        <button type="button" onclick="openBooking()" data-ev="click_plan_ecommerce" data-ev-label="premium" class="w-full py-3.5 border-2 border-slate-900 text-slate-900 rounded-full font-bold hover:bg-slate-900 hover:text-white transition-all text-xs uppercase tracking-widest">Consultar</button>
-                        <details class="border-t border-slate-100 pt-4"><summary class="flex items-center justify-between font-black text-[12px] uppercase tracking-widest text-blue-700">Preguntas frecuentes<svg class="chev w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" d="M19 9l-7 7-7-7"/></svg></summary><div class="mt-4 space-y-2">
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Qué incluye el Premium?</summary><p class="text-slate-500 text-sm mt-2">Ajustes HTML/CSS, productos ilimitados, checkout con tu identidad, todos los medios de pago y operadores logísticos.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Cuánto tarda la entrega?</summary><p class="text-slate-500 text-sm mt-2">18–25 días hábiles.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Vende en marketplaces (Mercado Libre, TikTok, Pinterest)?</summary><p class="text-slate-500 text-sm mt-2">Sí, es una solución multicanal.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Incluye análisis financiero?</summary><p class="text-slate-500 text-sm mt-2">Sí, panel financiero completo y análisis de cohortes.</p></details>
-                            <details class="bg-slate-50 rounded-xl px-4 py-3"><summary class="text-sm font-bold text-slate-800">¿Sirve si también vendo en local físico?</summary><p class="text-slate-500 text-sm mt-2">Sí; incluye punto de venta (POS) integrado y capacitación de 3 horas.</p></details>
-                        </div></details>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-8 p-8 bg-slate-50 rounded-[2.5rem] border border-slate-100 space-y-4">
-                <h3 class="font-bold text-sm uppercase tracking-widest text-slate-400">Módulos opcionales</h3>
-                <div class="grid grid-cols-2 md:grid-cols-3 gap-2">
-                    <div class="p-3 bg-white rounded-xl border border-slate-100 text-[11px] font-bold text-slate-600">Chat Nube (WhatsApp 24hs)</div>
-                    <div class="p-3 bg-white rounded-xl border border-slate-100 text-[11px] font-bold text-slate-600">Marketing Nube (email)</div>
-                    <div class="p-3 bg-white rounded-xl border border-slate-100 text-[11px] font-bold text-slate-600">Punto de Venta (POS)</div>
-                    <div class="p-3 bg-white rounded-xl border border-slate-100 text-[11px] font-bold text-slate-600">Integración ERP (Dux, Odoo, Tango)</div>
-                    <div class="p-3 bg-white rounded-xl border border-slate-100 text-[11px] font-bold text-slate-600 md:col-span-2">Desarrollo a medida · Diseño avanzado</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="casos" class="px-6 max-w-7xl mx-auto py-12">
-            <div class="border-l-8 border-blue-600 pl-6 mb-8">
-                <h2 class="text-3xl font-extrabold tracking-tight">Casos · Tienda Nube</h2>
-                <p class="text-slate-500 mt-2">Una herramienta a medida conectada al catálogo de la tienda.</p>
-            </div>
-            <div class="bento-card p-8">
-                <span class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-[11px] font-black uppercase">Comercio</span>
-                <h3 class="text-2xl font-extrabold mt-4">Precios, cotizaciones y etiquetas en un solo lugar</h3>
-                <p class="text-sm text-slate-500 mt-3">Consultar precios, cotizar y armar listas exigía varias herramientas separadas. Desarrollé una aplicación web que toma el catálogo exportado de Tienda Nube y reúne buscador, cotizador con descuentos por cantidad, etiquetas y listas de precios en PDF. El equipo trabaja siempre con los precios del día.</p>
-                <div class="flex gap-6 pt-4 flex-wrap">
-                    <div><p class="text-2xl font-black text-blue-600">4</p><p class="text-[10px] uppercase font-bold text-slate-400">Módulos conectados</p></div>
-                    <div><p class="text-2xl font-black text-slate-900">3</p><p class="text-[10px] uppercase font-bold text-slate-400">Listas según el cliente</p></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contacto" class="px-6 max-w-5xl mx-auto py-20">
-            <div class="rounded-[3rem] p-14 text-center text-white" style="background:#020617;">
-                <h2 class="text-4xl md:text-5xl font-extrabold tracking-tighter">Armemos tu tienda.</h2>
-                <p class="text-slate-400 mt-4 text-lg max-w-xl mx-auto">Contame qué querés vender y coordinamos.</p>
-                <button type="button" onclick="openBooking()" data-ev="click_agendar" data-ev-label="tienda-nube" class="mt-8 px-10 py-4 bg-blue-600 text-white rounded-2xl font-black hover:scale-105 transition-all text-sm uppercase tracking-widest">Consultar ➔</button>
-            </div>
-        </section>
-    </main>
-
-    <div id="site-footer"></div>
-
-    <script src="/assets/js/site.js" defer></script>
-    <script src="/assets/js/booking.js" defer></script>
-    <script>
-      window.addEventListener('DOMContentLoaded', function () {
-        MDSite.injectSchema({
-          tipo: 'Service',
-          nombre: 'Tienda Nube (E-Commerce)',
-          descripcion: 'Implementación profesional de tiendas en TiendaNube con planes Básico, Intermedio y Premium (USD 180–900), pagos, envíos, canales y capacitación.',
-          url: 'https://martinduarte.com/servicios/tienda-nube/',
-          audience: ['Pymes', 'Emprendedores', 'Público general'],
-          breadcrumb: [
-            { name: 'Inicio', url: 'https://martinduarte.com/' },
-            { name: 'Servicios', url: 'https://martinduarte.com/#ayuda' },
-            { name: 'Tienda Nube', url: 'https://martinduarte.com/servicios/tienda-nube/' }
-          ],
-          faqs: [
-            { q: '¿Qué incluye el plan Básico?', a: 'Configuración completa, template a elección, dominio, hasta 150 productos, Pago y Envío Nube y capacitación de 1 hora.' },
-            { q: '¿En cuánto tiempo está lista la tienda Básica?', a: '5–7 días hábiles.' },
-            { q: '¿Me alcanza el Básico para empezar a vender?', a: 'Sí; es una tienda lista para operar desde el primer día.' },
-            { q: '¿Necesito experiencia previa?', a: 'No; incluye capacitación para que la gestiones vos.' },
-            { q: '¿Puedo subir de plan después?', a: 'Sí, se puede escalar a Intermedio o Premium.' },
-            { q: '¿Qué suma el Intermedio respecto del Básico?', a: 'Personalización avanzada, SEO con IA, hasta 300 productos, Mercado Pago + logística (Andreani/OCA), canales sociales y panel de estadísticas.' },
-            { q: '¿Cuánto tarda la entrega del Intermedio?', a: '10–14 días hábiles.' },
-            { q: '¿Incluye venta por Instagram y Facebook?', a: 'Sí, más Google Shopping.' },
-            { q: '¿Para quién es el Intermedio?', a: 'Para quien ya vende y quiere una tienda más completa y conectada.' },
-            { q: '¿El Intermedio incluye capacitación?', a: 'Sí, 2 horas sobre marketing, canales y reportes.' },
-            { q: '¿Qué incluye el Premium?', a: 'Ajustes HTML/CSS, productos ilimitados, checkout con tu identidad, todos los medios de pago y operadores logísticos.' },
-            { q: '¿Cuánto tarda la entrega del Premium?', a: '18–25 días hábiles.' },
-            { q: '¿Vende en marketplaces (Mercado Libre, TikTok, Pinterest)?', a: 'Sí, es una solución multicanal.' },
-            { q: '¿Incluye análisis financiero?', a: 'Sí, panel financiero completo y análisis de cohortes.' },
-            { q: '¿Sirve si también vendo en local físico?', a: 'Sí; incluye punto de venta (POS) integrado y capacitación de 3 horas.' }
-          ]
-        });
-      });
-    </script>
-</body>
-</html>
+<body>
+<header><div class="w"><a class="logo" href="/">MARTIN<b>DUARTE</b></a>
+<nav id="n"><details class="dd"><summary>Servicios</summary><div><a href="/servicios/arquitectura-de-datos/">Datos y nube</a><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a><a href="/servicios/automatizaciones/">Integraciones y automatizaciones</a><a href="/servicios/tienda-nube/" aria-current=page>Tienda Nube</a><a href="/servicios/desarrollo-web/">Páginas y aplicaciones web</a></div></details><a href="/#casos">Casos de éxito</a><a href="/#sobre-mi">Sobre mí</a><a href="/blog/">Blog</a><a href="/#contacto">Contacto</a></nav>
+<a class="b" data-ev="click_agendar" href="https://calendly.com/martynduarte/sample-30min">Agendar</a><button id="m" aria-expanded="false" aria-controls="n">Menú</button></div></header>
+<main><div class="sh"><div class="w"><div><p class="mig"><a href="/">Inicio</a> / <a href="/#ayuda">Servicios</a> / Tienda Nube</p><h1>Armo tu tienda en Tienda Nube</h1><p>Dejo configurados los productos, los pagos y los envíos, y te enseño a manejarla. Hay tres planes con el precio publicado.</p><div class="cta"><a class="b" data-ev="click_agendar" href="https://calendly.com/martynduarte/sample-30min">Agendá 30 minutos</a><a class="b o" data-ev="open_whatsapp" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn">Escribime por WhatsApp</a></div></div><svg viewBox="0 0 520 360" role="img" aria-label="Una tienda online con sus productos y el botón de compra"><rect width="520" height="360" fill="#1e3a8a"/><g font-family="Plus Jakarta Sans,sans-serif" font-size="17" font-weight="600" fill="#0f172a"><rect x="50" y="36" width="420" height="288" rx="16" fill="#fff"/><rect x="50" y="36" width="420" height="52" rx="16" fill="#2563eb"/><rect x="50" y="70" width="420" height="18" fill="#2563eb"/><text x="74" y="69" fill="#fff">Tu tienda</text><rect x="74" y="110" width="112" height="112" rx="12" fill="#bfdbfe"/><rect x="74" y="234" width="76" height="10" rx="5" fill="#94a3b8"/><rect x="74" y="258" width="112" height="40" rx="10" fill="#0f172a"/><text x="130" y="284" font-size="15" fill="#fff" text-anchor="middle">Comprar</text><rect x="202" y="110" width="112" height="112" rx="12" fill="#dbeafe"/><rect x="202" y="234" width="76" height="10" rx="5" fill="#94a3b8"/><rect x="202" y="258" width="112" height="40" rx="10" fill="#0f172a"/><text x="258" y="284" font-size="15" fill="#fff" text-anchor="middle">Comprar</text><rect x="330" y="110" width="112" height="112" rx="12" fill="#93c5fd"/><rect x="330" y="234" width="76" height="10" rx="5" fill="#94a3b8"/><rect x="330" y="258" width="112" height="40" rx="10" fill="#0f172a"/><text x="386" y="284" font-size="15" fill="#fff" text-anchor="middle">Comprar</text></g></svg></div></div>
+<section><div class="w"><h2>Planes</h2><p class="lead">Son pagos únicos. Si empezás con un plan, después podés pasar a otro.</p><div class="planes"><article><em></em><h3>Básico</h3><big>USD 180 a 250</big><small>Entrega en 5 a 7 días hábiles</small><ul><li>Configuración completa, con nombre, logo y colores</li><li>Plantilla a elección y dominio</li><li>Hasta 150 productos, con edición de fotos con IA</li><li>Pago Nube y Envío Nube</li><li>1 hora de capacitación</li></ul><a class="b" data-ev="click_plan_ecommerce" data-ev-label="Básico" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn%2C%20quiero%20consultar%20por%20el%20plan%20Básico%20de%20Tienda%20Nube">Consultar</a></article><article class=el><em>Más elegido</em><h3>Intermedio</h3><big>USD 350 a 480</big><small>Entrega en 10 a 14 días hábiles</small><ul><li>Todo lo del Básico</li><li>Más personalización y SEO con IA</li><li>Hasta 300 productos y 2 centros de distribución</li><li>Mercado Pago, Andreani y OCA</li><li>Instagram, Facebook y Google Shopping</li><li>Panel de estadísticas</li><li>2 horas de capacitación</li></ul><a class="b" data-ev="click_plan_ecommerce" data-ev-label="Intermedio" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn%2C%20quiero%20consultar%20por%20el%20plan%20Intermedio%20de%20Tienda%20Nube">Consultar</a></article><article><em></em><h3>Premium</h3><big>USD 600 a 900</big><small>Entrega en 18 a 25 días hábiles</small><ul><li>Todo lo del Intermedio</li><li>Ajustes de HTML y CSS, y productos ilimitados</li><li>Checkout con tu identidad</li><li>Todos los medios de pago y operadores de envío</li><li>Mercado Libre, TikTok y Pinterest</li><li>Panel financiero y punto de venta</li><li>3 horas de capacitación</li></ul><a class="b" data-ev="click_plan_ecommerce" data-ev-label="Premium" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn%2C%20quiero%20consultar%20por%20el%20plan%20Premium%20de%20Tienda%20Nube">Consultar</a></article></div>
+<p class="minor">También se pueden sumar por separado Chat Nube para WhatsApp, Marketing Nube, punto de venta, la conexión con Dux, Odoo o Tango, desarrollo a medida y diseño avanzado.</p></div></section><section id="casos" class=blanco><div class="w"><h2>Casos de éxito</h2><p class="lead">Una herramienta que hice para un comercio que vende por Tienda Nube.</p><div class="cases par"><a href="/casos/#myananda"><big>4 tareas</big><small>en una sola herramienta</small><h3>MyAnanda</h3><p>Les armé una herramienta para consultar precios, cotizar, hacer etiquetas y sacar la lista mayorista, a partir del catálogo de su tienda.</p><span>Ver el caso</span></a></div></div></section><section><div class="w"><h2 style="margin-bottom:24px">Preguntas frecuentes</h2><details open><summary>¿Necesito experiencia para manejar la tienda?</summary><p>No. Todos los planes incluyen capacitación para que la puedas manejar vos.</p></details><details><summary>¿Puedo vender por Instagram y Facebook?</summary><p>Sí, desde el plan Intermedio, que también incluye Google Shopping.</p></details><details><summary>¿Sirve si también tengo un local?</summary><p>Sí. El plan Premium incluye un punto de venta para el local.</p></details><details><summary>¿Se puede conectar con mi sistema de gestión?</summary><p>Sí, es un módulo aparte. Más detalles en <a href="/servicios/automatizaciones/">integraciones</a>.</p></details></div></section><section class="blanco"><div class="w"><h2>Otros servicios</h2><ul class="otros"><li><a href="/servicios/arquitectura-de-datos/">Datos y nube</a><span>Tableros, orden de la información y nube.</span></li><li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a><span>Usar IA en tu negocio, mentorías y formación.</span></li><li><a href="/servicios/automatizaciones/">Integraciones y automatizaciones</a><span>Conectar sistemas y sacar tareas repetidas.</span></li><li><a href="/servicios/desarrollo-web/">Páginas y aplicaciones web</a><span>Páginas para tu negocio y aplicaciones a medida.</span></li></ul></div></section><section class="end" id="contacto"><div class="w"><div><h2>Hablemos</h2><p>Contame qué necesitás y vemos cómo te puedo ayudar. La primera reunión es de 30 minutos.</p><div class="cta"><a class="b" data-ev="click_agendar" href="https://calendly.com/martynduarte/sample-30min">Agendá 30 minutos</a><a class="b o" data-ev="open_whatsapp" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn">Escribime por WhatsApp</a></div></div>
+<ol><li><b>WhatsApp</b><a data-ev="open_whatsapp" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn">11 2379-7308</a></li><li><b>LinkedIn</b><a href="https://www.linkedin.com/in/martinduarte/">linkedin.com/in/martinduarte</a></li></ol></div></section></main><footer><div class="w"><span>© 2026 Martín Duarte</span><a href="https://www.linkedin.com/in/martinduarte/">LinkedIn</a><a href="/ebooks/">Ebooks</a><a href="https://shop.martinduarte.com/">Tienda</a></div></footer>
+<script>{const m=document.getElementById('m'),n=document.getElementById('n'),s=o=>{n.classList.toggle('on',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Cerrar':'Menú'};m.addEventListener('click',()=>s(!n.classList.contains('on')));n.addEventListener('click',e=>e.target.closest('a')&&s(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')s(false)})}</script>
+<script>{const d=document.querySelector('.dd');document.addEventListener('click',e=>{if(!d.contains(e.target)||e.target.closest('.dd a'))d.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape')d.open=false})}</script>
+<script src="/assets/js/site.js" defer></script>
+</body></html>
