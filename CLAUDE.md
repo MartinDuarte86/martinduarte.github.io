@@ -88,8 +88,8 @@ El código de producción (este repo, `martinduarte.com`) se despliega vía Verc
 - Paleta: primary `#0F172A`, brand `#2563EB`, bg `#F8FAFC`. Tipografía: titulares en `Space Grotesk`, cuerpo en `Plus Jakarta Sans`.
 - `Master en Inteligencia Artificial (UdeSA)` siempre debe figurar primero en cualquier listado académico/de credenciales.
 - Brochures de servicio: mínimo 3 páginas, deben incluir una página de perfil/autoridad más páginas de detalle derivadas del servicio, y el PDF impreso (`@media print`) debe coincidir con la tipografía/sistema de color de la landing. Todo brochure de servicio necesita tanto una fuente HTML como un PDF derivado de ese HTML.
-- `ca-pub-1594572872514423` (AdSense) debe permanecer en el `<head>`.
-- Cualquier CTA de `Agendar reunión` debe abrir el formulario calificador de 5 pasos; al completarlo, redirigir automáticamente a `https://calendly.com/martynduarte/sample-30min`.
+- `ca-pub-1594572872514423` (AdSense) va solo en el `<head>` de las páginas de `/ebooks/`.
+- Cualquier CTA de `Agendar reunión` va directo a `https://calendly.com/martynduarte/sample-30min`, sin formulario previo.
 
 ## Documentación y base de conocimiento
 

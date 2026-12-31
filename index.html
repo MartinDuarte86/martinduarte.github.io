@@ -1,366 +1,229 @@
-﻿<!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<!DOCTYPE html>
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Martín Duarte | Senior Data Architect & AI Strategist</title>
-    
-    <!-- ===== SEO / Metadatos ===== -->
-    <meta name="description" content="Martín Duarte, Senior Data Architect & AI Strategist. Arquitectura de datos cloud, gobierno, ingeniería, IA aplicada y e-commerce (Tienda Nube). Preparo tus datos hoy para rentabilizarlos con Agentes de IA mañana.">
-    <meta name="author" content="Martín Duarte">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#0F172A">
-    <link rel="canonical" href="https://martinduarte.com/">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Martín Duarte">
-    <meta property="og:locale" content="es_AR">
-    <meta property="og:title" content="Martín Duarte | Senior Data Architect & AI Strategist">
-    <meta property="og:description" content="Arquitectura de datos cloud, gobierno, ingeniería, IA aplicada y e-commerce. Preparo tus datos hoy para rentabilizarlos con Agentes de IA mañana.">
-    <meta property="og:url" content="https://martinduarte.com/">
-    <!-- TODO: reemplazar por un PNG/JPG dedicado de 1200x630 (los scrapers sociales no renderizan SVG) -->
-    <meta property="og:image" content="https://martinduarte.com/assets/martin-profile.jpg">
-    <meta property="og:image:alt" content="Martín Duarte — Senior Data Architect & AI Strategist">
-
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Martín Duarte | Senior Data Architect & AI Strategist">
-    <meta name="twitter:description" content="Arquitectura de datos cloud, gobierno, ingeniería, IA aplicada y e-commerce. Preparo tus datos hoy para rentabilizarlos con Agentes de IA mañana.">
-    <meta name="twitter:image" content="https://martinduarte.com/assets/martin-profile.jpg">
-
-    <!-- Preconnect a orígenes de terceros -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://www.googletagmanager.com">
-
-    <!-- ===== Structured Data (JSON-LD) — GEO ===== -->
-    <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martín Duarte | Datos e inteligencia artificial para pymes</title>
+<meta name="description" content="Soy Martín Duarte, arquitecto de datos e inteligencia artificial. Ayudo a pymes, emprendedores y pequeñas industrias a ordenar su información y empezar a usar IA.">
+<meta name="author" content="Martín Duarte">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0F172A">
+<link rel="canonical" href="https://martinduarte.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Martín Duarte">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Martín Duarte | Datos e inteligencia artificial para pymes">
+<meta property="og:description" content="Soy Martín Duarte, arquitecto de datos e inteligencia artificial. Ayudo a pymes, emprendedores y pequeñas industrias a ordenar su información y empezar a usar IA.">
+<meta property="og:url" content="https://martinduarte.com/">
+<meta property="og:image" content="https://martinduarte.com/assets/martin-profile.jpg">
+<meta property="og:image:alt" content="Martín Duarte">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Martín Duarte | Datos e inteligencia artificial para pymes">
+<meta name="twitter:description" content="Soy Martín Duarte, arquitecto de datos e inteligencia artificial. Ayudo a pymes, emprendedores y pequeñas industrias a ordenar su información y empezar a usar IA.">
+<meta name="twitter:image" content="https://martinduarte.com/assets/martin-profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="/assets/css/home.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://martinduarte.com/#martin",
+      "name": "Martín Duarte",
+      "url": "https://martinduarte.com/",
+      "image": "https://martinduarte.com/assets/martin-profile.jpg",
+      "jobTitle": "Arquitecto de datos e inteligencia artificial",
+      "description": "Arquitecto de datos e inteligencia artificial. Trabaja con pymes, emprendedores y pequeñas industrias en datos, nube, integraciones e IA.",
+      "sameAs": [
+        "https://linkedin.com/in/martinduarte"
+      ],
+      "knowsAbout": [
+        "Arquitectura de datos",
+        "Data lakehouse",
+        "Gobierno de datos",
+        "Ingeniería de datos",
+        "Inteligencia artificial",
+        "Agentes de IA",
+        "FinOps",
+        "AWS",
+        "Azure",
+        "E-commerce Tienda Nube"
+      ],
+      "alumniOf": [
         {
-          "@type": "Person",
-          "@id": "https://martinduarte.com/#martin",
-          "name": "Martín Duarte",
-          "url": "https://martinduarte.com/",
-          "image": "https://martinduarte.com/assets/martin-profile.jpg",
-          "jobTitle": "Senior Data Architect & AI Strategist",
-          "description": "Enterprise Solution Architect especializado en arquitectura de datos cloud, gobierno de datos, ingeniería de datos e inteligencia artificial aplicada al negocio.",
-          "sameAs": [
-            "https://linkedin.com/in/martinduarte"
-          ],
-          "knowsAbout": [
-            "Arquitectura de datos",
-            "Data lakehouse",
-            "Gobierno de datos",
-            "Ingeniería de datos",
-            "Inteligencia artificial",
-            "Agentes de IA",
-            "FinOps",
-            "AWS",
-            "Azure",
-            "E-commerce Tienda Nube"
-          ],
-          "alumniOf": [
-            {
-              "@type": "CollegeOrUniversity",
-              "name": "Universidad de San Andrés",
-              "description": "Master en Inteligencia Artificial"
-            },
-            {
-              "@type": "CollegeOrUniversity",
-              "name": "Universidad de Palermo",
-              "description": "Licenciatura en Big Data"
-            }
-          ]
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad de San Andrés",
+          "description": "Maestría en Inteligencia Artificial (en curso)"
         },
         {
-          "@type": "ProfessionalService",
-          "@id": "https://martinduarte.com/#service",
-          "name": "Martín Duarte — Enterprise Data Strategy",
-          "url": "https://martinduarte.com/",
-          "image": "https://martinduarte.com/assets/martin-profile.jpg",
-          "founder": { "@id": "https://martinduarte.com/#martin" },
-          "areaServed": "AR",
-          "description": "Consultoría de arquitectura de datos, gobierno, ingeniería, inteligencia artificial y e-commerce para empresas.",
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Portafolio de servicios",
-            "itemListElement": [
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Arquitectura de Datos", "description": "Diagnóstico, blueprint, migración, modernización, FinOps y gobierno de datos cloud." } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Inteligencia Artificial", "description": "Analytics avanzado, machine learning y automatizaciones con agentes de IA sobre datos reales del negocio." } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-Commerce Tienda Nube", "description": "Implementación profesional de tiendas online en Tienda Nube: configuración, productos, pagos, envíos y capacitación." } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desarrollo Web / Software", "description": "Plataformas a medida, landing pages e integraciones." } }
-            ]
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad de Palermo",
+          "description": "Licenciatura en Big Data"
+        }
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://martinduarte.com/#service",
+      "name": "Martín Duarte, datos e inteligencia artificial",
+      "url": "https://martinduarte.com/",
+      "image": "https://martinduarte.com/assets/martin-profile.jpg",
+      "founder": {
+        "@id": "https://martinduarte.com/#martin"
+      },
+      "areaServed": "AR",
+      "description": "Consultoría de datos, nube, integraciones e inteligencia artificial para pymes, emprendedores y pequeñas industrias.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Portafolio de servicios",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Arquitectura de Datos",
+              "description": "Diagnóstico, blueprint, migración, modernización, FinOps y gobierno de datos cloud."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Inteligencia Artificial",
+              "description": "Analytics avanzado, machine learning y automatizaciones con agentes de IA sobre datos reales del negocio."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "E-Commerce Tienda Nube",
+              "description": "Implementación profesional de tiendas online en Tienda Nube: configuración, productos, pagos, envíos y capacitación."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Desarrollo Web / Software",
+              "description": "Plataformas a medida, landing pages e integraciones."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://martinduarte.com/#website",
+      "url": "https://martinduarte.com/",
+      "name": "Martín Duarte",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://martinduarte.com/#martin"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://martinduarte.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Trabajás con pymes o solo con grandes empresas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con las dos. El trabajo se ajusta al tamaño y al presupuesto de cada negocio."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://martinduarte.com/#website",
-          "url": "https://martinduarte.com/",
-          "name": "Martín Duarte",
-          "inLanguage": "es",
-          "publisher": { "@id": "https://martinduarte.com/#martin" }
+          "@type": "Question",
+          "name": "¿Necesito tener los datos ordenados para empezar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Primero vemos cómo está todo hoy, aunque esté desordenado, y empezamos por lo más importante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo aprender a usar IA aunque arranque de cero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Doy formación y mentorías y no hace falta que sepas nada de antes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo son los precios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de lo que haya que hacer. Después de la primera reunión te paso una propuesta con el precio. En Tienda Nube los planes ya tienen el precio publicado."
+          }
         }
       ]
     }
-    </script>
-
-
-
-
-    <!-- Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1594572872514423" crossorigin="anonymous"></script>
-
-    <link rel="stylesheet" href="/assets/css/tailwind.css">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
-    
-    <!-- Chosen Palette: Deep Slate & Strategic Blue -->
-    <!-- Application Structure Plan: 
-         - Human-Centric Hero: Centrado en la evolución hacia Agentes de IA.
-         - Codex Section: Casos STAR-A (PAE, Hermes, Cargo Five, SAP, Dataflow).
-         - Core Services: Catálogo detallado con brochures descargables (simulados).
-         - Complementary Services: Grid de capacidades técnicas especializadas.
-         - Academic Vault: Master en IA (UdeSA) y Lic. en Big Data (UP).
-         - Smart Scheduling: Formulario de 5 pasos para cualificación de leads B2B.
-    -->
-    <!-- Visualization & Content Choices: 
-         - Radar Chart (PAE Blueprint).
-         - Multi-step Form Logic (Vanilla JS).
-         - Layout: Bento Grid para casos de éxito y Listado Estructural para servicios.
-         CONFIRMACIÓN: NO se utilizan gráficos SVG. NO se utiliza Mermaid JS. -->
-    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
-
+  ]
+}
+</script>
 </head>
-<body class="antialiased selection:bg-blue-100 selection:text-blue-900" data-pilar="">
+<body>
+<header><div class="w"><a class="logo" href="#inicio">MARTIN<b>DUARTE</b></a>
+<nav id="n"><a href="#ayuda">Cómo puedo ayudarte</a><a href="#casos">Casos de éxito</a><a href="#sobre-mi">Sobre mí</a><a href="#escribo">Libros y artículos</a><a href="#contacto">Contacto</a></nav>
+<a class="b" data-ev="click_agendar" href="https://calendly.com/martynduarte/sample-30min">Agendar</a><button id="m" aria-expanded="false" aria-controls="n">Menú</button></div></header>
+<main id="inicio">
+<div class="hero"><div class="w"><div class="t"><h1>Tecnología de gran empresa, a la medida de tu negocio</h1>
+<p>Hola, soy Martín Duarte. Soy arquitecto de datos y estoy haciendo la Maestría en Inteligencia Artificial en la Universidad de San Andrés. Trabajo con pymes, emprendedores y pequeñas industrias que quieren ordenar su información y empezar a usar IA.</p><div class="cta"><a class="b" data-ev="click_agendar" href="https://calendly.com/martynduarte/sample-30min">Agendá 30 minutos</a><a class="b o" data-ev="open_whatsapp" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn">Escribime por WhatsApp</a></div></div>
+<img src="/assets/home/martin.jpg" alt="Martín Duarte en su escritorio, con un mate en la mano"></div></div>
+<div class="back"><div class="w"><span>Trabajo con datos hace más de 14 años. Pasé por</span><strong>JPMorgan</strong><strong>NTT DATA</strong><strong>Cencosud</strong></div></div>
 
-    <!-- Skip-link (accesibilidad) -->
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[100] focus:top-4 focus:left-4 focus:bg-slate-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-full text-sm font-bold">Saltar al contenido</a>
+<section id="ayuda"><div class="w"><h2>¿Cómo puedo ayudarte?</h2><p class="lead">Estos son algunos de los problemas con los que trabajo. Si alguno se parece a lo que te pasa, escribime y lo vemos.</p>
+<div class="help">
+<article><h3>“Cada área tiene un número distinto”</h3><div><b>Datos: qué hago</b><p>Junto la información de ventas, stock y costos en un solo lugar y armo los tableros para que la puedas ver todos los días.</p></div><div><b>Qué te queda</b><p>Todos miran el mismo número y saben de dónde sale.</p><a href="/servicios/arquitectura-de-datos/">Ver más sobre datos</a></div></article>
+<article><h3>“Tenemos todo en una sola computadora”</h3><div><b>Nube: qué hago</b><p>Paso tu información a la nube, en AWS o Azure. Lo hago por etapas para que puedas seguir trabajando normalmente.</p></div><div><b>Qué te queda</b><p>Tu equipo entra a la información desde donde esté y vos sabés cuánto pagás por mes.</p><a href="/servicios/arquitectura-de-datos/">Ver más sobre nube</a></div></article>
+<article><h3>“Cargamos lo mismo en dos sistemas”</h3><div><b>Integraciones: qué hago</b><p>Conecto tu sistema de gestión con las planillas, la tienda o lo que uses, para que la información pase sola de un lado al otro.</p></div><div><b>Qué te queda</b><p>Se carga una sola vez y te llega un aviso si algo falla.</p><a href="/servicios/automatizaciones/">Ver más sobre integraciones</a></div></article>
+<article><h3>“Queremos usar IA y no sabemos por dónde empezar”</h3><div><b>Inteligencia artificial: qué hago</b><p>Miro con vos qué información tenés y qué tareas te llevan más tiempo. Con eso vemos dónde te conviene usar IA primero.</p></div><div><b>Qué te queda</b><p>Un plan ordenado por prioridad. El plan es tuyo y lo podés hacer conmigo o con otra persona.</p><a href="/servicios/automatizaciones/">Ver más sobre IA</a></div></article>
+</div><p class="minor">También hago <a href="/servicios/automatizaciones/">automatizaciones</a>, <a href="/servicios/tienda-nube/">Tienda Nube</a> y <a href="/servicios/desarrollo-web/">páginas web</a>, si tu proyecto lo necesita.</p></div></section>
 
-    <!-- Partials compartidos (inyectados por site.js) -->
-    <div id="site-nav"></div>
-    <div id="site-whatsapp"></div>
+<section class="ia" id="ia"><div class="w"><div><h2>La IA también está a la altura de tu empresa</h2><p>No hace falta invertir grandes cantidades de dinero para empezar, hace falta tomar buenas decisiones. En eso te puedo ayudar.</p><a class="b" data-ev="click_agendar" href="https://calendly.com/martynduarte/sample-30min">Agendá 30 minutos</a></div>
+<div><h3>Algunas cosas que se pueden hacer</h3><ul><li><b>Preguntarles a tus datos</b>Por ejemplo, qué producto te dejó más ganancia este mes.</li><li><b>Estimar ventas y stock</b>A partir de lo que ya vendiste, para saber cuánto comprar.</li><li><b>Leer facturas y documentos</b>Para no cargarlos a mano. Vos revisás antes de guardar.</li></ul></div></div></section>
 
-    <main id="main" class="space-y-32">
+<section id="casos"><div class="w"><h2>Casos de éxito</h2><p class="lead">Estos son algunos de los proyectos en los que trabajé. En cada uno podés ver el detalle.</p><div class="cases">
+<a href="/casos/#energia"><big>−80%</big><small>en el tiempo de gestión de órdenes de trabajo</small><h3>Sector energético</h3><p>Tenían tres plataformas que funcionaban por separado y las unifiqué.</p><span>Ver el caso</span></a>
+<a href="/casos/#educacion"><big>−40%</big><small>en la factura mensual de la nube</small><h3>Sector educativo</h3><p>Casi todo lo que se procesaba por día era trabajo repetido. Lo encontré y rediseñé esa parte.</p><span>Ver el caso</span></a>
+<a href="/casos/#finanzas"><big>50+</big><small>procesos de datos migrados</small><h3>Sector financiero</h3><p>Pasé los procesos a una plataforma más ordenada y con los datos personales protegidos.</p><span>Ver el caso</span></a>
+<a href="/casos/#logistica"><big>2,5 M</big><small>de eventos por mes</small><h3>Sector logístico</h3><p>Necesitaban ver la operación casi en el momento, con un costo mensual razonable.</p><span>Ver el caso</span></a>
+<a href="/casos/#myananda"><big>4 tareas</big><small>en una sola herramienta</small><h3>MyAnanda</h3><p>Les armé una herramienta para consultar precios, cotizar, hacer etiquetas y sacar la lista mayorista.</p><span>Ver el caso</span></a>
+</div><p class="minor">También hice un <a href="/casos/#generador">generador de landings con IA</a>. Le contás de tu negocio, te arma 3 diseños y vos elegís uno.</p><p class="minor">Hay más proyectos en las páginas de <a href="/servicios/arquitectura-de-datos/#casos">datos</a>, <a href="/servicios/inteligencia-artificial/#casos">inteligencia artificial</a> y <a href="/servicios/tienda-nube/#casos">Tienda Nube</a>.</p></div></section>
 
-        <!-- Hero: Tesis de Evolución -->
-        <section class="pt-48 pb-20 px-6 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-            <div class="space-y-10">
-                <div class="inline-flex items-center gap-3 px-4 py-2 bg-blue-50 border border-blue-100 rounded-full">
-                    <span class="w-3 h-3 bg-blue-600 rounded-full animate-pulse"></span>
-                    <span class="text-[10px] font-black uppercase tracking-widest text-blue-700">Enterprise Solution Architect</span>
-                </div>
-                <h1 class="text-6xl md:text-8xl font-extrabold leading-[0.92] tracking-tighter">
-                    ¿Tu arquitectura <br>está lista para <span class="text-blue-600">la IA?</span>
-                </h1>
-                <p class="text-xl text-slate-500 leading-relaxed max-w-xl font-medium">
-                    Los datos en años anteriores eran el petróleo. Hoy, los <strong class="font-bold text-slate-700">Agentes de IA</strong> transforman ese crudo en rentabilidad. ¿Estás preparado para el camino natural de evolución de tu negocio?
-                </p>
-                <div class="flex flex-wrap gap-6">
-                    <button onclick="openBooking()" class="px-10 py-5 bg-blue-600 text-white rounded-[2rem] font-black shadow-2xl shadow-blue-200 hover:scale-105 transition-all text-sm uppercase tracking-widest">
-                        Agendar reunión ➔
-                    </button>
-                    <div class="flex items-center gap-4 px-6 py-4 bg-white border border-slate-200 rounded-[2rem] shadow-sm">
-                        <div class="w-10 h-10 bg-slate-100 rounded-xl flex items-center justify-center font-bold">🎓</div>
-                        <div>
-                            <p class="text-[10px] font-black uppercase text-slate-400">Master en IA</p>
-                            <p class="text-sm font-bold">U. de San Andrés</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="relative group">
-                <div class="aspect-[4/5] bg-slate-900 rounded-[4rem] overflow-hidden border-[16px] border-white shadow-2xl relative">
-                    <img
-                        src="assets/martin-profile.jpg"
-                        alt="Martín Duarte — Senior Data Architect & AI Strategist"
-                        class="w-full h-full object-cover object-top"
-                        loading="eager"
-                    >
-                </div>
-                <div class="absolute -bottom-10 -right-10 bg-white p-8 rounded-[2.5rem] shadow-2xl border border-slate-100 space-y-4 max-w-[200px]">
-                    <p class="text-[10px] font-black uppercase text-blue-600">Evolución Nativa</p>
-                    <p class="text-[10px] font-medium text-slate-400 leading-tight italic">
-                        "Preparo los datos hoy para rentabilizar productos mañana."
-                    </p>
-                </div>
-            </div>
-        </section>
+<section class="dark view" id="como-trabajo"><div class="w"><div><h2>Cómo trabajo</h2><p class="lead">Trabajo por mi cuenta, así que hablás siempre conmigo, desde la primera reunión hasta que queda funcionando.</p></div>
+<ul><li><h3>Hablamos 30 minutos</h3>Me contás qué te está pasando y te digo si te puedo ayudar. Si no soy la persona indicada, también te lo digo.</li>
+<li><h3>Te paso una propuesta</h3>Con lo que voy a hacer, cuánto tiempo lleva y cuánto sale.</li>
+<li><h3>Lo hacemos por etapas</h3>Vas viendo los avances y podemos corregir en el camino.</li>
+<li><h3>Te enseño a usarlo</h3>La idea es que después lo puedan manejar vos y tu equipo.</li></ul></div></section>
 
-        <!-- 2 · Barra de confianza -->
-        <section class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="bento-card p-6 text-center">
-                    <p class="text-3xl font-black text-blue-600">−80%</p>
-                    <p class="text-[10px] uppercase font-bold text-slate-400 mt-1">Tiempo de gestión OT (Oil &amp; Gas)</p>
-                </div>
-                <div class="bento-card p-6 text-center">
-                    <p class="text-3xl font-black text-slate-900">−40%</p>
-                    <p class="text-[10px] uppercase font-bold text-slate-400 mt-1">Factura cloud (serverless AWS)</p>
-                </div>
-                <div class="bento-card p-6 text-center">
-                    <p class="text-3xl font-black text-blue-600">2.5M</p>
-                    <p class="text-[10px] uppercase font-bold text-slate-400 mt-1">Eventos/mes procesados</p>
-                </div>
-                <div class="bento-card p-6 text-center">
-                    <p class="text-3xl font-black text-slate-900">50+</p>
-                    <p class="text-[10px] uppercase font-bold text-slate-400 mt-1">Pipelines migrados (compliance BCRA)</p>
-                </div>
-            </div>
-        </section>
+<section class="me" id="sobre-mi"><div class="w"><div><h2>Sobre mí</h2>
+<p>Empecé en 2008 en una mesa de ayuda, dando soporte a usuarios. Después implementé sistemas de gestión para depósito y logística, y desde 2012 trabajo con datos.</p>
+<p>Estuve varios años en Cencosud armando tableros e indicadores. Más tarde trabajé como arquitecto de datos en JPMorgan y en NTT DATA. Hoy trabajo por mi cuenta, y me interesa que las empresas más chicas también puedan aprovechar todo esto.</p>
+<div class="uni"><h3>Maestría en Inteligencia Artificial</h3><b>Universidad de San Andrés, en curso</b><p>La empecé en 2026 y la termino a fines de 2027.</p></div>
+<div class="job"><span>Título</span><div><b>Licenciado en Big Data</b><br><i>Universidad de Palermo</i></div></div><div class="job"><span>AWS</span><div><b>Certified Cloud Practitioner</b><br><i>Amazon Web Services, 2022 a 2025</i></div></div><div class="job"><span>Azure</span><div><b>Azure Fundamentals</b><br><i>Microsoft</i></div></div></div>
+<div><div class="job"><span>2026 a hoy</span><div><b>Consultor independiente</b><br><i>Datos, nube e IA</i></div></div><div class="job"><span>2025 a 2026</span><div><b>NTT DATA</b><br><i>Expert Data Architect</i></div></div><div class="job"><span>2023 a 2025</span><div><b>JPMorgan</b><br><i>Data Architect Associate VP</i></div></div><div class="job"><span>2013 a 2020</span><div><b>Cencosud</b><br><i>Senior Business Intelligence Analyst</i></div></div><div class="job"><span>2010 a 2013</span><div><b>Sistemas de gestión y BI</b><br><i>Depósito, logística e indicadores</i></div></div><div class="job"><span>2008 a 2010</span><div><b>Mesa de ayuda</b><br><i>Líder de soporte a usuarios</i></div></div><img src="/assets/home/mano.jpg" alt="Martín dibuja un diagrama en una tableta"></div></div></section>
 
-        <!-- 3 · Servicios: 5 pilares como tarjetas-resumen -->
-        <section id="servicios" class="max-w-7xl mx-auto px-6 space-y-12">
-            <div class="text-center max-w-3xl mx-auto space-y-4">
-                <h2 class="text-4xl md:text-5xl font-extrabold tracking-tighter">Cómo puedo ayudarte</h2>
-                <p class="text-slate-500 text-lg">Cinco líneas de trabajo, cada una con su propia página. Elegí la que resuelve tu problema.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <a href="/servicios/arquitectura-de-datos/" class="bento-card p-8 flex flex-col gap-4 group">
-                    <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl" aria-hidden="true">📊</div>
-                    <h3 class="text-xl font-extrabold">Arquitectura de Datos</h3>
-                    <p class="text-sm text-slate-500 flex-1">Diseñar, ordenar y modernizar tu plataforma de datos, con gobierno, FinOps y liderazgo fraccional.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 group-hover:translate-x-1 transition-transform">Ver más →</span>
-                </a>
-                <a href="/servicios/inteligencia-artificial/" class="bento-card p-8 flex flex-col gap-4 group">
-                    <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl" aria-hidden="true">🤖</div>
-                    <h3 class="text-xl font-extrabold">Inteligencia Artificial</h3>
-                    <p class="text-sm text-slate-500 flex-1">Mentorías para acelerar y formación + acompañamiento para arrancar de cero. La IA a tu alcance.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 group-hover:translate-x-1 transition-transform">Ver más →</span>
-                </a>
-                <a href="/servicios/automatizaciones/" class="bento-card p-8 flex flex-col gap-4 group">
-                    <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl" aria-hidden="true">⚡</div>
-                    <h3 class="text-xl font-extrabold">Automatizaciones</h3>
-                    <p class="text-sm text-slate-500 flex-1">Agentes de IA y flujos autónomos que ejecutan el trabajo repetitivo, con AI Readiness como entrada.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 group-hover:translate-x-1 transition-transform">Ver más →</span>
-                </a>
-                <a href="/servicios/tienda-nube/" class="bento-card p-8 flex flex-col gap-4 group">
-                    <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl" aria-hidden="true">🛒</div>
-                    <h3 class="text-xl font-extrabold">Tienda Nube</h3>
-                    <p class="text-sm text-slate-500 flex-1">Implementación profesional de tu e-commerce en TiendaNube. Con planes y precios visibles.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 group-hover:translate-x-1 transition-transform">Ver más →</span>
-                </a>
-                <a href="/servicios/desarrollo-web/" class="bento-card p-8 flex flex-col gap-4 group">
-                    <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl" aria-hidden="true">⚙️</div>
-                    <h3 class="text-xl font-extrabold">Desarrollo Web</h3>
-                    <p class="text-sm text-slate-500 flex-1">Landing pages (incluido el generador con IA), plataformas a medida e integraciones.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 group-hover:translate-x-1 transition-transform">Ver más →</span>
-                </a>
-                <div class="bento-card p-8 flex flex-col justify-center gap-3 text-white" style="background:#0F172A;">
-                    <p class="text-[10px] font-black uppercase tracking-widest text-blue-400">¿No sabés por dónde empezar?</p>
-                    <p class="text-sm text-slate-300">Agendá una reunión y lo vemos juntos.</p>
-                    <button type="button" onclick="openBooking()" data-ev="click_agendar" data-ev-label="servicios" class="mt-2 self-start px-6 py-3 bg-blue-600 text-white rounded-full font-black text-[11px] uppercase tracking-widest hover:bg-blue-700 transition-all">Agendar reunión</button>
-                </div>
-            </div>
-        </section>
+<section class="write" id="escribo"><div class="w"><h2>Libros, ebooks y artículos</h2><p class="lead">También escribo para explicar estos temas de forma simple.</p><div class="book"><img src="/assets/home/tapa.jpg" alt="Tapa de Machine Learning con criterio, Tomo 1">
+<div><h3>Machine Learning con criterio, Tomo 1</h3><p>Es mi libro digital. Tiene 105 páginas y 10 notebooks para que pruebes los ejemplos.</p><a class="b" href="https://shop.martinduarte.com/">Ver el libro</a></div>
+<div><ul><li><a href="/ebooks/">Por fin vas a entender la Inteligencia Artificial</a>Es un ebook gratis para quien nunca entendió del tema.</li><li><a href="https://www.linkedin.com/pulse/m%C3%A1s-all%C3%A1-del-hype-6-verdades-que-est%C3%A1n-redefiniendo-la-martin-duarte-klzdf/">Más allá del hype: 6 verdades sobre la IA y los datos</a>Artículo en LinkedIn.</li><li><a href="https://www.linkedin.com/pulse/m%C3%A1s-all%C3%A1-del-dashboard-lo-que-10-a%C3%B1os-gestionando-petabytes-duarte-srglf/">Más allá del dashboard</a>Artículo en LinkedIn sobre cómo saber si tus datos están bien.</li></ul></div></div></div></section>
 
-        <!-- 4 · Casos destacados (enlazan al pilar; el detalle vive dentro) -->
-        <section id="casos" class="max-w-7xl mx-auto px-6 space-y-8">
-            <div class="border-l-8 border-blue-600 pl-8">
-                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Casos de éxito</h2>
-                <p class="text-slate-500 mt-3">Resultados con métricas concretas. El detalle de cada caso vive dentro de su pilar.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <a href="/servicios/arquitectura-de-datos/#casos" class="bento-card p-8 group">
-                    <span class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-[10px] font-black uppercase">Oil &amp; Gas</span>
-                    <h3 class="text-xl font-extrabold mt-4">Governance Multi-Plataforma</h3>
-                    <p class="text-sm text-slate-500 mt-2">−80% en tiempo de gestión OT homologando 3 frentes analíticos.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 mt-4 inline-block">Ver en Arquitectura →</span>
-                </a>
-                <a href="/servicios/arquitectura-de-datos/#casos" class="bento-card p-8 group">
-                    <span class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-[10px] font-black uppercase">Financiero</span>
-                    <h3 class="text-xl font-extrabold mt-4">Medallion Architecture</h3>
-                    <p class="text-sm text-slate-500 mt-2">50+ pipelines migrados con compliance BCRA / Ley 25.326.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 mt-4 inline-block">Ver en Arquitectura →</span>
-                </a>
-                <a href="/servicios/automatizaciones/#casos" class="bento-card p-8 group">
-                    <span class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-[10px] font-black uppercase">Automatización</span>
-                    <h3 class="text-xl font-extrabold mt-4">Generador de landings con IA</h3>
-                    <p class="text-sm text-slate-500 mt-2">Un agente de punta a punta: brief → 3 diseños → aprobación → deploy.</p>
-                    <span class="text-[11px] font-black uppercase tracking-widest text-blue-600 mt-4 inline-block">Ver en Automatizaciones →</span>
-                </a>
-            </div>
-        </section>
+<section><div class="w"><h2 style="margin-bottom:24px">Preguntas frecuentes</h2>
+<details open><summary>¿Trabajás con pymes o solo con grandes empresas?</summary><p>Con las dos. El trabajo se ajusta al tamaño y al presupuesto de cada negocio.</p></details>
+<details><summary>¿Necesito tener los datos ordenados para empezar?</summary><p>No. Primero vemos cómo está todo hoy, aunque esté desordenado, y empezamos por lo más importante.</p></details>
+<details><summary>¿Puedo aprender a usar IA aunque arranque de cero?</summary><p>Sí. Doy <a href="/servicios/inteligencia-artificial/">formación y mentorías</a> y no hace falta que sepas nada de antes.</p></details>
+<details><summary>¿Cómo son los precios?</summary><p>Depende de lo que haya que hacer. Después de la primera reunión te paso una propuesta con el precio. En Tienda Nube los <a href="/servicios/tienda-nube/">planes ya tienen el precio publicado</a>.</p></details></div></section>
 
-        <!-- 5 · Sobre mí (bio + credenciales — Master IA UdeSA primero) -->
-        <section id="sobre-mi" class="py-24 bg-slate-900 text-white rounded-[4rem] mx-6">
-            <div class="max-w-7xl mx-auto px-10 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-                <div class="space-y-12">
-                    <div class="border-l-8 border-blue-500 pl-8">
-                        <p class="text-[11px] font-black uppercase tracking-widest text-blue-400 mb-3">Sobre mí</p>
-                        <h2 class="text-4xl font-extrabold tracking-tighter">Arquitecto de datos y estratega de IA.</h2>
-                        <p class="text-slate-400 mt-4 text-lg leading-relaxed">Ayudo a empresas y pymes a ordenar sus datos y a aplicar IA con criterio de negocio. Estas son mis credenciales.</p>
-                    </div>
-                    <div class="space-y-8">
-                        <!-- UdeSA (primero — restricción de marca) -->
-                        <div class="flex items-start gap-6 p-8 bg-slate-800 rounded-3xl border border-slate-700">
-                            <div class="logo-tile bg-blue-500/15 border border-blue-400/25 text-blue-300">UdeSA</div>
-                            <div>
-                                <h3 class="font-black text-xl">Master en Inteligencia Artificial</h3>
-                                <p class="text-sm text-blue-400 font-bold uppercase tracking-widest mt-1">Universidad de San Andrés</p>
-                                <p class="text-[11px] text-slate-400 mt-3">Enfoque avanzado en agentes inteligentes y optimización de valor de negocio mediante IA.</p>
-                            </div>
-                        </div>
-                        <!-- UP -->
-                        <div class="flex items-start gap-6 p-8 bg-slate-800 rounded-3xl border border-slate-700">
-                            <div class="logo-tile bg-white/5 border border-slate-600 text-white">UP</div>
-                            <div>
-                                <h3 class="font-black text-xl">Licenciado en Big Data</h3>
-                                <p class="text-sm text-blue-400 font-bold uppercase tracking-widest mt-1">Universidad de Palermo</p>
-                                <p class="text-[11px] text-slate-400 mt-2">Fundamentación teórica y práctica en el manejo de grandes volúmenes de información.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-slate-800 p-12 rounded-[3.5rem] border border-slate-700 space-y-10">
-                    <h3 class="text-xs font-black uppercase tracking-widest text-slate-500">AWS / IBM Certification Stack</h3>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="p-4 bg-slate-900 rounded-2xl text-[10px] font-bold border border-slate-700 text-center">AWS Cloud Practitioner</div>
-                        <div class="p-4 bg-slate-900 rounded-2xl text-[10px] font-bold border border-slate-700 text-center">AWS Data Analytics</div>
-                        <div class="p-4 bg-slate-900 rounded-2xl text-[10px] font-bold border border-slate-700 text-center">Architectural Thinking (IBM)</div>
-                        <div class="p-4 bg-slate-900 rounded-2xl text-[10px] font-bold border border-slate-700 text-center">Data Lakes on AWS</div>
-                        <div class="p-4 bg-slate-900 rounded-2xl text-[10px] font-bold border border-slate-700 text-center col-span-2">Job Roles in the Cloud</div>
-                    </div>
-                    <p class="text-[10px] text-slate-500 italic leading-relaxed">Validaciones internacionales en infraestructura cloud, análisis de datos y pensamiento arquitectónico de clase mundial.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 6 · FAQ breve -->
-        <section id="faq" class="max-w-4xl mx-auto px-6 space-y-8">
-            <div class="text-center">
-                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tighter">Preguntas frecuentes</h2>
-            </div>
-            <div class="space-y-3">
-                <details class="bento-card p-6"><summary class="flex justify-between items-center font-bold cursor-pointer">¿Trabajás con pymes o solo con grandes empresas?<span class="text-blue-600" aria-hidden="true">+</span></summary><p class="text-slate-500 text-sm mt-3">Con ambas. El alcance de cada servicio se ajusta al tamaño y al presupuesto del negocio.</p></details>
-                <details class="bento-card p-6"><summary class="flex justify-between items-center font-bold cursor-pointer">¿Necesito tener los datos ordenados para empezar?<span class="text-blue-600" aria-hidden="true">+</span></summary><p class="text-slate-500 text-sm mt-3">No; el diagnóstico parte del estado actual, por desordenado que esté, y prioriza quick wins.</p></details>
-                <details class="bento-card p-6"><summary class="flex justify-between items-center font-bold cursor-pointer">¿Puedo aprender a usar IA aunque arranque de cero?<span class="text-blue-600" aria-hidden="true">+</span></summary><p class="text-slate-500 text-sm mt-3">Sí; el pilar de Inteligencia Artificial incluye formación + acompañamiento sin conocimientos previos.</p></details>
-                <details class="bento-card p-6"><summary class="flex justify-between items-center font-bold cursor-pointer">¿Cómo son los precios?<span class="text-blue-600" aria-hidden="true">+</span></summary><p class="text-slate-500 text-sm mt-3">Cada servicio cierra en "Consultar / Agendar" para acordar alcance. La única excepción es Tienda Nube, que tiene precios visibles por plan.</p></details>
-            </div>
-        </section>
-
-        <!-- 7 · Contacto (sección propia, fuera del footer) -->
-        <section id="contacto" class="max-w-5xl mx-auto px-6 py-12">
-            <div class="rounded-[3rem] p-14 text-center text-white" style="background:#020617;">
-                <h2 class="text-4xl md:text-5xl font-black italic tracking-tighter">¿Desafiamos el status quo?</h2>
-                <p class="text-slate-400 mt-4 text-lg max-w-xl mx-auto">Agendá una reunión y vemos cómo ordenar tus datos y aplicar IA en tu negocio.</p>
-                <button type="button" onclick="openBooking()" data-ev="click_agendar" data-ev-label="contacto" class="mt-8 px-12 py-5 bg-blue-600 text-white rounded-2xl font-black text-lg hover:scale-105 transition-all shadow-2xl shadow-blue-900/40">Agendar reunión ➔</button>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer (navegación secundaria / legal — inyectado por site.js) -->
-    <div id="site-footer"></div>
-
-    <!-- Modal calificador de 5 pasos (inyectado por booking.js) -->
-    <div id="site-booking"></div>
-
-
-
-    <!-- Partials compartidos + modal calificador -->
-    <script src="/assets/js/site.js" defer></script>
-    <script src="/assets/js/booking.js" defer></script>
-</body>
-</html>
+<section class="end" id="contacto"><div class="w"><div><h2>Hablemos</h2><p>Contame qué necesitás y vemos cómo te puedo ayudar. La primera reunión es de 30 minutos.</p><div class="cta"><a class="b" data-ev="click_agendar" href="https://calendly.com/martynduarte/sample-30min">Agendá 30 minutos</a><a class="b o" data-ev="open_whatsapp" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn">Escribime por WhatsApp</a></div></div>
+<ol><li><b>WhatsApp</b><a data-ev="open_whatsapp" href="https://wa.me/541123797308?text=Hola%20Mart%C3%ADn">11 2379-7308</a></li><li><b>Correo</b><a href="mailto:martynduarte@gmail.com">martynduarte@gmail.com</a></li><li><b>LinkedIn</b><a href="https://www.linkedin.com/in/martinduarte/">linkedin.com/in/martinduarte</a></li></ol></div></section></main>
+<footer><div class="w"><span>© 2026 Martín Duarte</span><a href="https://www.linkedin.com/in/martinduarte/">LinkedIn</a><a href="/ebooks/">Ebooks</a><a href="https://shop.martinduarte.com/">Tienda</a></div></footer>
+<script>{const m=document.getElementById('m'),n=document.getElementById('n'),s=o=>{n.classList.toggle('on',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Cerrar':'Menú'};m.addEventListener('click',()=>s(!n.classList.contains('on')));n.addEventListener('click',e=>e.target.closest('a')&&s(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')s(false)})}</script>
+<script src="/assets/js/site.js" defer></script>
+</body></html>
