@@ -14,9 +14,8 @@ BRAND RULES - MARTIN DUARTE 2026
   - Must include profile/authority page plus service details derived from the service source document.
   - Printed PDF must match landing typography and color system through `@media print`.
 - AdSense:
-  - Ensure `ca-pub-1594572872514423` remains in `<head>`.
+  - `ca-pub-1594572872514423` goes in the `<head>` of `/ebooks/` pages only.
 - CTA:
-  - Any `Agendar reunión` CTA must open the 5-step qualifier form.
-  - After form completion, redirect automatically to `https://calendly.com/martynduarte/sample-30min`.
+  - Any `Agendar reunión` CTA goes straight to `https://calendly.com/martynduarte/sample-30min`, with no form before it.
 - Brochure downloads:
   - Every service brochure must keep an HTML source and a PDF download derived from that HTML.

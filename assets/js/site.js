@@ -7,7 +7,6 @@
  *   <div id="site-nav"></div>
  *   <div id="site-footer"></div>
  *   <div id="site-whatsapp"></div>
- *   <div id="site-booking"></div>   (lo puebla booking.js)
  *
  * y al final del <body>:
  *   <script src="/assets/js/site.js" defer></script>
